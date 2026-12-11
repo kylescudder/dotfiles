@@ -1,11 +1,11 @@
 { pkgs, ... }:
 
 let
-  version = "0.1.14-nightly.20261204.5706";
+  version = "0.1.16-nightly.20261211.6068";
 
   src = pkgs.fetchurl {
     url = "https://github.com/pingdotgg/t3code/releases/download/v${version}/T3-Code-Nightly-x86_64.AppImage";
-    hash = "sha256-6BeVLo8CiZCCeQOJ4qhEKAWKEOcxQbZpo0ZzCu5q7Pw=";
+    hash = "sha256-Dg426w5XgsITqorm+WU88ePmhlZSDo2whna4Mos6YKU=";
   };
 
   contents = pkgs.appimageTools.extractType2 {
